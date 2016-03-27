@@ -1,0 +1,1 @@
+Soon this will document how to use the GUI of Waves.
